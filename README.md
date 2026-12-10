@@ -10,6 +10,7 @@ A shared library of UI/UX guides, patterns, prompts, and links that anyone on th
 | Frontend design | [Frontend Design Agent Skills](frontend-design/agent-skills.md) | Impeccable and Unslop for designing, auditing, and refining interfaces with a coding assistant. |
 | UI components | [UI Component Libraries](frontend-design/ui-component-libraries.md) | Watermelon UI for React blocks and layouts, and Motion Primitives for animated components. |
 | Motion and animation | [Motion & Animation Tools](motion-animation/tools.md) | 10 resources for web UI motion, numeric tweening, 2D graphics, and video production. |
+| Video production | [Claude Code Video Skills](motion-animation/claude-code-video-skills.md) | 10 video workflows with upstream links and copy-ready briefs for demos, explainers, shorts, and edits. |
 | Navigation | [Mobile Navigation Patterns](navigation/mobile-navigation.md) | 15 patterns, a copy-ready audit prompt, and a testing checklist. |
 | Visual assets | [Visual Asset Generators](visual-assets/generators.md) | Haikei for generating SVG and PNG backgrounds, shapes, and patterns. |
 

@@ -28,6 +28,8 @@ For ready-made animated React components, see [UI Component Libraries](../fronte
 
 ## Programmatic Video
 
+For Claude Code workflows and example briefs, see [Claude Code Video Skills](claude-code-video-skills.md).
+
 | Resource | When to reach for it |
 | --- | --- |
 | [Remotion Skills](https://github.com/remotion-dev/skills) | Give a coding assistant guidance for composing and rendering videos in an existing or new Remotion project. This is a skills collection, not the video library. |
