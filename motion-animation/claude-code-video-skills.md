@@ -1,6 +1,6 @@
 # Claude Code Video Skills
 
-Use this guide to pick a workflow for product videos, explainers, shorts, or edits. Follow the maintainer's setup instructions in your video workspace, then replace the bracketed fields and paste the prompt into Claude Code. The prompts here are original examples; upstream prompt collections are linked where available. For general setup, see the [Claude Code skills documentation](https://code.claude.com/docs/en/skills).
+Use this guide to pick a workflow for product videos, explainers, shorts, edits, or breakdowns of reference videos. Follow the maintainer's setup instructions in your video workspace, then replace the bracketed fields and paste the prompt into Claude Code. The prompts here are original examples; upstream prompt collections are linked where available. For general setup, see the [Claude Code skills documentation](https://code.claude.com/docs/en/skills).
 
 Before installing a skill in your video project, review its `SKILL.md`, scripts, dependencies, and permissions. Confirm before sending private footage to external services, downloading assets, or using paid providers. Check asset usage rights, review a storyboard or short preview before rendering, and write outputs to a new directory so source media stays intact.
 
@@ -103,3 +103,12 @@ Use HyperFrames when you'd rather build motion graphics with HTML, CSS, and Java
 ```text
 Use HyperFrames to create a 12-second HTML-based intro for [product] using [local logo and brand tokens]. Animate a title, one real UI panel, and an end card on a seekable timeline. Use only supplied assets, lint the composition, and show a preview and contact sheet before rendering a 1080p MP4.
 ```
+
+## rea-video
+
+[Repository and setup](https://github.com/JuneYaooo/rea-video) · [Skill file](https://github.com/JuneYaooo/rea-video/blob/main/skills/rea-video/SKILL.md) · [VIDEO.md format](https://videomd.github.io/videomd/)
+
+Use rea-video to break down a reference video before you remake it. It works out shot by shot whether footage was filmed, AI-generated, 3D, or code-driven, and covers cuts, captions, and audio. It writes a readable report plus a layered VIDEO.md file that other agents can reuse. It needs ffmpeg and Python 3.10+; a video-capable model endpoint is optional and makes the live, AI, and 3D calls more accurate.
+
+```text
+Use rea-video to break down [reference.mp4], a video we have the rights to study. List each shot with timestamps and say whether it is live footage, AI-generated, 3D, screen recording, or code-driven, with the evidence for each call. Note the cut rhythm, caption style, and audio. Then propose a remake plan for [our product] using [approved assets] and the Remotion skills. Flag shots we would need to film or record ourselves. Do not upload the video to an external model without my approval.
