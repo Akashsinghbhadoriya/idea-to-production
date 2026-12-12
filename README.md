@@ -1,4 +1,4 @@
-# Everything Design
+# Idea to Production
 
 A shared library for designing and building products: UI/UX guides, patterns, prompts and links, plus an agent-driven software development lifecycle (SDLC) that takes a product from idea to production. Anyone on the team can use it. This is a Markdown-only reference repo: browse it on GitHub, share a guide in a design review, or copy a checklist or template into a project. Nothing to install or run.
 
